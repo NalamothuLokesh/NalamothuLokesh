@@ -10,6 +10,7 @@ Building scalable full-stack web applications, AI-powered developer tools, and b
 - **LinkedIn:** [linkedin.com/in/lokesh-nalamothu](https://in.linkedin.com/in/lokesh-nalamothu)
 - **GitHub:** [github.com/NalamothuLokesh](https://github.com/NalamothuLokesh)
 - **Email:** [lokeshnalamothu89@gmail.com](mailto:lokeshnalamothu89@gmail.com)
+- **Portfolio:** [https://lokeshs.cv/](https://lokeshs.cv/)
 
 ---
 
