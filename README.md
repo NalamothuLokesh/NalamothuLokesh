@@ -58,4 +58,4 @@ Building scalable full-stack web applications, AI-powered developer tools, and b
 ---
 
 ### 📊 GitHub Activity
-![Lokesh Nalamothu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=NalamothuLokesh&show_icons=true&theme=tokyonight&hide_border=true)
+![Lokesh Nalamothu's GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=NalamothuLokesh&show_icons=true&theme=tokyonight&hide_border=true)
